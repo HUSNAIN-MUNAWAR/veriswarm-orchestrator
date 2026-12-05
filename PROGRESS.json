@@ -1,7 +1,7 @@
 {
   "project": "veriswarm-orchestrator",
   "status": "working-core-delivered",
-  "updated": "2026-11-23",
+  "updated": "2026-12-06",
   "milestones": {
     "foundation": "complete",
     "real-execution-adapter": "complete-but-authentication-dependent",
@@ -11,6 +11,6 @@
     "product-ui": "complete-minimal",
     "research-evidence": "fixture-only",
     "demonstration": "reproduction-script-ready",
-    "release": "pending-user-github-remote"
+    "release": "remote-main-pushed; hosted-deployment-not-claimed"
   }
 }

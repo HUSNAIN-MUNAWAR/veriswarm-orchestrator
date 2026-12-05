@@ -2,69 +2,69 @@
   "capture": "Playwright Chromium",
   "baseUrl": "http://127.0.0.1:4321",
   "viewport": "1440x900",
-  "runId": "36e3db20-3e09-4471-9250-321b84badeeb",
+  "runId": "aab7bcbc-73ac-4cae-8ae4-b7f3b993cca3",
   "provider": "MockAgentProvider",
   "truth": "deterministic fixture evidence",
   "screenshotIdentityCheck": "02/03/04 SHA-256 values are required to differ",
   "screenshotEvidence": [
     {
       "file": "01-overview.png",
-      "sha256": "ee077545f91f59729446d77f220599e1a85d6eba2f88af2447f6fd575d2d9fa9",
+      "sha256": "2ae8f8f62da757de50fd5227c5b5fa4560efa9698bc1ca9c4099531db45e513d",
       "intent": "command center and truth banner"
     },
     {
       "file": "02-live-execution.png",
-      "sha256": "eec877b1c3292f34d76a715c9e3eeb4e5499b4ba05aa3139a210f74db13ca9ac",
+      "sha256": "535edec1cc9dd3dfca204429fef9efd8c6c68a7214f5d0f49efc58343a2f58cc",
       "intent": "persisted live execution state and transitions"
     },
     {
       "file": "03-task-dag.png",
-      "sha256": "0513052b2d54cd5ce289f3238a7f8d8df7b522977d5214adfc2967c76b2a5dc3",
+      "sha256": "e8e21f06980e8671dccef8bd40db68a8ce9154907de8174b85c6132d06d9787e",
       "intent": "persisted dependency graph and task states"
     },
     {
       "file": "04-agent-trace.png",
-      "sha256": "c3394e455b4002086ec64c6bce2ef085f2ff2f3f0aca4a28b585ff97720ff020",
+      "sha256": "520d65eec9e8da7e11a72cd809181c6a031e7aa688edd09a724c98284ba75015",
       "intent": "provider/tool provenance and independent verifier"
     },
     {
       "file": "05-approval-center.png",
-      "sha256": "f039a520440929663bc99f316a756d85388098e2b22eecf603683e295d197a01",
+      "sha256": "d0814579bb7fe3ef5c7e6a9d7ef7f84025ce08b71ed0c4e98f715e0fe94418e4",
       "intent": "approval interruption"
     },
     {
       "file": "06-prompt-lab.png",
-      "sha256": "4b3ddac6006ddf42db24db19a06e1714fca53c4c90caea708960c4b0a29cd99f",
+      "sha256": "6e9f562270a324689cbde8600c5d7412d65bbc94693f9d0252f6b8399aede2e9",
       "intent": "versioned instructions"
     },
     {
       "file": "07-evaluation-lab.png",
-      "sha256": "c8973273478a4c6ae5c94e2711697f0027f5a27660543dc6a2dec5c742e095df",
+      "sha256": "9a095d27ae5a714b9510f47d7eb7ecec241d8cdf4017b2b2895a3456cdec3f8b",
       "intent": "measured development comparison"
     },
     {
       "file": "08-architecture.png",
-      "sha256": "ca31acbb6e8d447efdd5f05dd1213d3a6d9776b8a0323a58d6ff44da98fc3427",
+      "sha256": "23873038a45fc053ec65e3d9e99de454062a43bc4366a64ea34bda2567e67562",
       "intent": "implemented/proposed boundary"
     },
     {
       "file": "09-reproducibility.png",
-      "sha256": "3fa25dc49e31da114564840362ff9e6af6cba197f0b1c3d58b2c671763052b1c",
+      "sha256": "364c7236d5c443b1bd9df7a3ed16b5c4a7f343e1ce799616e99ecb5f3c02fdd5",
       "intent": "experiment contract and limits"
     },
     {
       "file": "10-evidence-inspector.png",
-      "sha256": "470debf4deb8ef6e23b9c6e4d669df865b510625998698c174c5dcde3aeda9f7",
+      "sha256": "864446c21c1c19659c3b7c544a894db126abb0405af0aba0d69a7b3e1ed13dad",
       "intent": "artifact and verifier evidence"
     },
     {
       "file": "11-mobile.png",
-      "sha256": "df55b3937728a436c98b0f7c6fd0475052cb12147624bd460577c3b7134aeab4",
+      "sha256": "ec30bc72dec2a7645664cd080c4859c99f851ddb7fa606dca86641da0de04d3c",
       "intent": "responsive control plane"
     }
   ],
   "gifDurationSeconds": 12.01,
-  "videoDurationSeconds": 70.2,
+  "videoDurationSeconds": 66.2,
   "mediaIntent": {
     "gif": "8-12 second README preview",
     "mp4": "60-90 second complete research walkthrough"
@@ -85,5 +85,5 @@
   "video": "docs\\assets\\demo\\veriswarm-demo.mp4",
   "gif": "docs\\assets\\demo\\veriswarm-walkthrough.gif",
   "poster": "docs\\assets\\demo\\demo-poster.png",
-  "capturedAt": "2026-11-23T16:50:47Z"
+  "capturedAt": "2026-12-05T23:19:28Z"
 }

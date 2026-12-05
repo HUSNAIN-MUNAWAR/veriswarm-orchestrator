@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T16:54:25.931Z",
+  "generatedAt": "2026-12-05T23:13:14.534Z",
   "provider": "MockAgentProvider",
   "records": [
     {
@@ -15,10 +15,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "285c446e-c5a8-4a45-9a17-687ab6e4b460",
+      "runId": "ace269db-a889-4b12-833d-324889cd2b06",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-2",
@@ -33,10 +33,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "66583e9e-a4c0-41b1-955d-7cc2995e565f",
+      "runId": "65511b7d-e728-45dd-be5c-0183d645437f",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-3",
@@ -51,10 +51,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "609b64cc-68c3-435a-8bb3-335750e2522d",
+      "runId": "2a86cbdc-68d5-4c6d-a0b8-43631a9cd563",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-4",
@@ -69,10 +69,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "f16d872f-86c5-4b12-87b1-527dcc01d7b3",
+      "runId": "81025d28-a278-4920-98c6-efaef575750a",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-5",
@@ -87,10 +87,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "6c1d6352-d7ba-4b2f-9a4a-752908a71489",
+      "runId": "7839eed6-a8f4-4cab-bcab-0a645f89bba1",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-6",
@@ -105,10 +105,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "9f53fd25-590f-4c3b-a2f1-2a4fa36d782f",
+      "runId": "ed6f23df-93d0-4f2e-b3eb-3f145870f09d",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-7",
@@ -123,10 +123,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "09dcbfcf-0fb4-403e-b5f0-c5e989c2974b",
+      "runId": "eadc1ed7-d5b0-4e44-a2c0-e98b557b8f04",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-8",
@@ -141,10 +141,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "30b2fcd1-a3de-4036-b81b-9e50e69cea05",
+      "runId": "fbf28f4c-3fed-4727-882a-3edd45addf2a",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-9",
@@ -159,10 +159,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "2ea2ef15-0b74-4fbb-b17f-2dbb745a83d9",
+      "runId": "8ec77934-d62f-4d24-bc40-1fc1874b938e",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-10",
@@ -177,10 +177,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "99d080c0-b2c3-40e2-ac64-198e121ad86c",
+      "runId": "40581eef-c50b-4c67-beeb-c61f90af821b",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-11",
@@ -195,10 +195,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "c5ee0b62-fbd0-4fd7-be69-eae37bd407d3",
+      "runId": "66cafff4-9bbd-4c47-8279-5d2bfd8910e8",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-12",
@@ -213,10 +213,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "5d3ed584-19c2-456f-a63c-6e069a385158",
+      "runId": "b4307ce2-6835-4de4-9976-90961decca00",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-1",
@@ -231,10 +231,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "b2fb17c1-8345-4b45-a8d6-5dd1c58d808e",
+      "runId": "c0e0dbf8-49c9-49bb-851d-877bb1fd44d0",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-2",
@@ -249,10 +249,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "21011942-6d85-4880-8f6a-bf0d9ba13011",
+      "runId": "52cd1773-06c5-4e43-8e2b-21b1158f2d02",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-3",
@@ -267,10 +267,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "fa02e40f-22f9-4503-80cc-ab4567f2a697",
+      "runId": "c170c65c-2b6c-44b0-af3d-2c1635a180ca",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-4",
@@ -285,10 +285,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "4e75f1bc-43fb-42c9-9691-3f33aee30cb8",
+      "runId": "7b773e0e-ec3b-48f9-bffb-b18e154c46d9",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-5",
@@ -303,10 +303,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "d13f2e0d-a30d-4f26-9497-088ca147b854",
+      "runId": "c3c1d310-bbc4-470a-b493-48fc52a61b1d",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-6",
@@ -321,10 +321,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "294935af-604d-410d-8198-f1a162f4e5a9",
+      "runId": "186b7b18-ba9d-4453-a93c-62aebdbd15ff",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-7",
@@ -339,10 +339,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "df4a3173-9723-4db7-b385-86a409c0a3ad",
+      "runId": "3c5d1a04-98a7-4bc3-bf9d-e31bba586445",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-8",
@@ -357,10 +357,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "dce73194-1e21-437a-bc18-d183bbe466c7",
+      "runId": "31db3ad7-bad3-43b8-9dd1-12854551e69e",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-9",
@@ -375,10 +375,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "1da238d2-ce66-4acc-805c-04535b508ee3",
+      "runId": "89acf46a-44c0-48a4-a6e5-910ac0d27fd6",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-10",
@@ -393,10 +393,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "c52c88e6-086f-4c87-ac86-0770e7a30e3f",
+      "runId": "1266d638-59fb-4e8a-8789-5aa9e9ffe566",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-11",
@@ -411,10 +411,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "728d4f53-c3de-4ec4-b737-f8217bb148d1",
+      "runId": "394169d9-83c2-4bab-a358-c7b0034b162c",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-12",
@@ -429,10 +429,10 @@
       "toolCalls": 3,
       "costUsd": 0.036,
       "totalEstimatedCostUsd": 0.036,
-      "runId": "2c6c81ad-45e5-436c-b6bf-29a28b47e957",
+      "runId": "65d8e30d-46a1-4882-8afc-e1d7e3dc970b",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-1",
@@ -447,10 +447,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "eb8493a9-a040-49ca-84c6-3ebb976ff34d",
+      "runId": "c95b6f81-1499-427f-80a4-694e910734ed",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-2",
@@ -465,10 +465,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "699b6702-b871-4c59-b409-26a6f8f9d687",
+      "runId": "342bd9f9-9ae7-445d-88f7-1d2810638444",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-3",
@@ -483,10 +483,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "23572986-6dd5-4281-a7b7-93f326342ccb",
+      "runId": "1f5039b7-100e-42f0-a2d8-0020886fdb1c",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-4",
@@ -501,10 +501,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "46c27076-74bb-4943-939b-abff894b2489",
+      "runId": "e5ad230b-e8bb-4b52-b057-a7b13784f638",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-5",
@@ -519,10 +519,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "cf50a070-fd03-47cf-948b-adf841d47256",
+      "runId": "c72afd43-faf2-49dc-88fb-d215b9c6bafb",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-6",
@@ -537,10 +537,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "4b9cca08-01ca-4e4f-96e0-44c36d0aeaae",
+      "runId": "696513ec-7831-474e-b146-3171593f6444",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-7",
@@ -555,10 +555,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "84c00017-a7d7-44a9-91a7-9ae7a3a56320",
+      "runId": "8bbc4dc2-9772-4859-9329-39817618bf18",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-8",
@@ -573,10 +573,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "cfeaa7ff-7530-4596-841b-a7bd166937ce",
+      "runId": "c84fa71d-2d78-4a4d-98e3-50dd5449dc63",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-9",
@@ -591,10 +591,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "66f04e4a-839d-4786-bb0f-a5a38842c335",
+      "runId": "69643850-de21-4fbb-8578-d9a5327e1e0b",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-10",
@@ -609,10 +609,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "86fd5a04-d91a-4ad7-b212-e76cf5e1476f",
+      "runId": "761f3545-4bcf-4047-bf28-2015ec3d3475",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-11",
@@ -627,10 +627,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "82397ca1-69ec-4748-bd9d-0917849187d7",
+      "runId": "3e4d814f-efb8-4a0e-b8dc-78be2698ba57",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-12",
@@ -645,10 +645,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "c8473881-1917-4009-ad11-aa7715ae54c0",
+      "runId": "19a6ec7c-fa00-47e2-a5c2-195876a9a731",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-1",
@@ -663,10 +663,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "ccdec4e1-9ab8-48a5-8ff2-1ef041d7209c",
+      "runId": "39f2caf9-b5d1-49b0-a410-ab49dc47cf94",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-2",
@@ -681,10 +681,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "9e6ab5b1-dee9-4d12-b964-a62e2ec557ef",
+      "runId": "8c859796-f3f6-417f-be41-1533bad237be",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-3",
@@ -699,10 +699,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "dadd8a5a-8ff4-4790-9076-3ecf7a76a1f1",
+      "runId": "f7dbe1e4-6aae-4794-80ff-fb92ec213447",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-4",
@@ -717,10 +717,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "dc618aa8-5da1-40c6-9fa1-009b8cb9d8b7",
+      "runId": "a8dc2eb7-c224-466e-8200-94d61e4bd424",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-5",
@@ -735,10 +735,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "9597d19d-fb1c-4b01-a655-793e4ef686b9",
+      "runId": "a2248511-047a-409b-9c99-79f6d504826b",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-6",
@@ -753,10 +753,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "12e6bbea-ad81-4959-adcb-26b195d99e52",
+      "runId": "37cd534b-8429-4633-83b3-2a43698043d7",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-7",
@@ -771,10 +771,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "57e5fdee-2c25-49f3-b228-ec122bf798c8",
+      "runId": "4e26c032-342f-433c-a00d-131076b75df8",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-8",
@@ -789,10 +789,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "baaf5af0-ba76-4722-b18f-d782f26c8b18",
+      "runId": "499e55b5-a63e-4426-8879-c1b92538e577",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-9",
@@ -807,10 +807,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "1208029f-b8f9-4a08-a81a-cdbf0ad64024",
+      "runId": "ea744a33-5ab9-472c-836a-af6f4966918e",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-10",
@@ -825,10 +825,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "8789ba39-853e-49aa-a00a-78766c0e7464",
+      "runId": "8f7baf1d-4eeb-46b2-8f5c-243f523fd71f",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-11",
@@ -843,10 +843,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "1f9c6517-5d50-4322-998e-c6183db9bf84",
+      "runId": "68e6fb09-40fc-4e6b-a1d3-f98ab12c62f2",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-12",
@@ -861,10 +861,10 @@
       "toolCalls": 5,
       "costUsd": 0.06,
       "totalEstimatedCostUsd": 0.1,
-      "runId": "1e53c18d-b4fe-4578-bc95-763e75b72d38",
+      "runId": "efe61696-d16b-47c4-b126-d68a9d6241de",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-1",
@@ -879,10 +879,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "762b9789-5f34-4b43-8b6d-060f529b06a3",
+      "runId": "164eacfc-5fd0-4430-ae0f-4b6ba9718437",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-2",
@@ -897,10 +897,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "f471d2ae-b84c-4491-b2e4-5a0c2acb46d7",
+      "runId": "59b98f3f-3165-4850-b9f3-512309412e77",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-3",
@@ -915,10 +915,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "8985019d-95c0-4df0-84fc-59f457788992",
+      "runId": "0f91ad21-0964-47f1-a90c-480a9f35ae21",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-4",
@@ -933,10 +933,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "5175b04a-cc5d-44e2-9df6-34e0843e8130",
+      "runId": "3bf04c7c-48d3-488d-95a5-92ea64a5d91a",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-5",
@@ -951,10 +951,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "dbdd021e-8240-4c90-a073-cdb8cb895163",
+      "runId": "69f94a48-6d56-4190-9ae4-e31c8e01a0e8",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-6",
@@ -969,10 +969,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "fce245b2-7b0f-47a9-ba8d-4a22e6ccc1db",
+      "runId": "3b43d95c-e7d1-4c96-8b50-59b989e59a5b",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-7",
@@ -987,10 +987,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "2e30ab00-08c6-4ac8-b550-a55620ec6fb7",
+      "runId": "f70a7fd6-228a-4903-9b85-42f0cea26555",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-8",
@@ -1005,10 +1005,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "5a813d2b-854a-4250-97c9-12a2c2783662",
+      "runId": "f9a84d2c-44ed-4526-b734-c84afbf94936",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-9",
@@ -1023,10 +1023,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "795c9d2d-c91e-4835-bedc-1d7993ff002b",
+      "runId": "49f7f450-401e-4582-a0f0-5928e9db4068",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-10",
@@ -1041,10 +1041,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "5cfe74a0-d191-4739-a882-e44e2d738c47",
+      "runId": "9a8b5452-e364-46c5-8d7a-2e0b39153460",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-11",
@@ -1059,10 +1059,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "c24ce291-ae38-40d1-9504-2c2d6720747d",
+      "runId": "0521557d-a2ed-4ec7-ab15-4a0413e685fc",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     },
     {
       "caseId": "order-idempotency-12",
@@ -1077,10 +1077,10 @@
       "toolCalls": 4,
       "costUsd": 0.048,
       "totalEstimatedCostUsd": 0.068,
-      "runId": "1379d39c-2d59-4834-b2a7-bef1c12f032f",
+      "runId": "557ffc65-ab55-4b08-b8bf-6459cc631588",
       "verificationExitCode": 0,
-      "initialWorkspaceHash": "457c30d4b2149445a5827a9ac649b2b4896a0e7e898f0d0f9f524424efb25675",
-      "finalWorkspaceHash": "fc982e685fa311601191075140840e602f522ae080b9e1083029223e9eec9ba7"
+      "initialWorkspaceHash": "10f881162e8c44e38262306157aa5e5f366b96a31d3d4f8be6fbb71f1da2b007",
+      "finalWorkspaceHash": "2369ac5c416efe87a7fd137d12b776058804a044881801ff0cbd2e9c5ef29972"
     }
   ]
 }

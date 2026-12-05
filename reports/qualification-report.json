@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T16:54:25.931Z",
+  "generatedAt": "2026-12-05T23:13:14.534Z",
   "status": "NOT EVALUATED",
   "reason": "Development executions completed, but no held-out cases were run; this report cannot support deployment qualification.",
   "heldOutCases": 7,
