@@ -11,3 +11,16 @@ The repository and control plane are functional, but the following boundaries re
 - **Hosting scope:** the GitHub repository is available at the configured remote, but no public application deployment URL is claimed. The supported demo URL is local: `http://localhost:4317`.
 
 These conditions are surfaced in the UI's provider/truth banner and in the README instead of being hidden behind simulated success.
+
+## Runtime/browser bind investigation — 2026-12-14
+
+The previously reported failure to bind port 4317 was reproduced as an environmental port collision, not as an application configuration defect:
+
+- With no listener present, `npm test` passed all 20 tests (`20 pass`, `0 fail`).
+- Starting the documented command, `npm run start`, with `VERISWARM_PROVIDER=mock` and an isolated temporary `VERISWARM_DATA_DIR` bound successfully to `127.0.0.1:4317`.
+- `GET http://127.0.0.1:4317/api/health` and `GET http://localhost:4317/api/health` both returned HTTP 200 with `{"ok":true,"provider":"MockAgentProvider"}`; `/` returned HTTP 200 and the HTML entrypoint.
+- Starting a second copy while the first process owned 4317 exited with code 1 and the exact Node error `listen EADDRINUSE: address already in use 127.0.0.1:4317`.
+- Starting the same command with `PORT=4318` logged `VeriSwarm API listening on http://127.0.0.1:4318`; the health endpoint and browser entrypoint also returned HTTP 200.
+- Headless Chromium loaded both ports, rendered `Reliable work, with receipts.`, showed `Mock runtime online`, and reported no console errors.
+
+Conclusion: no source change was required. A failed browser run against 4317 should first check for and stop the process already holding that port, or use a different `PORT`; this note does not assign a UI quality score.
