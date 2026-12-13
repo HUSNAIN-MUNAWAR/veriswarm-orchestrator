@@ -2,18 +2,36 @@ import { createHash } from "node:crypto";
 import type { AgentExecutionContext, AgentExecutionResult, Task } from "../../contracts/src/index.ts";
 import type { AgentProvider } from "../../codex-adapter/src/index.ts";
 import { FileStore } from "./store.ts";
-import { assertTransition, taskDependenciesSatisfied } from "./state-machine.ts";
+import { assertAcyclic, assertTransition, taskDependenciesSatisfied } from "./state-machine.ts";
 import { buildTaskPlan } from "./planner.ts";
 import { snapshotWorkspace, verifyOrderService, workspaceStateHash } from "../../evidence/src/verifier.ts";
 
-export async function executeRun(store: FileStore, runId: string, provider: AgentProvider): Promise<void> {
+const activeRuns = new WeakMap<FileStore, Map<string, Promise<void>>>();
+
+export function executeRun(store: FileStore, runId: string, provider: AgentProvider): Promise<void> {
+  let runs = activeRuns.get(store);
+  if (!runs) { runs = new Map(); activeRuns.set(store, runs); }
+  const existing = runs.get(runId);
+  if (existing) return existing;
+  let execution: Promise<void>;
+  execution = executeRunOnce(store, runId, provider).finally(() => {
+    if (runs?.get(runId) === execution) runs.delete(runId);
+  });
+  runs.set(runId, execution);
+  return execution;
+}
+
+async function executeRunOnce(store: FileStore, runId: string, provider: AgentProvider): Promise<void> {
   const initial = store.snapshot().runs.find((item) => item.id === runId); if (!initial) throw new Error("Run not found");
   let current = initial;
   if (current.status === "cancelled" || ["completed", "failed", "rejected"].includes(current.status)) return;
+  if (current.status === "awaiting_approval") return;
   if (current.status === "created") { assertTransition(current.status, "planned"); current = await store.updateRun(runId, { status: "planned" }); }
   if (!store.snapshot().tasks.some((task) => task.runId === runId)) for (const task of buildTaskPlan(runId, current.goal, current.workspace, current.strategy, current.requiresApproval || process.env.VERISWARM_REQUIRE_APPROVAL === "true")) await store.addTask(task);
   const plannedTasks = store.snapshot().tasks.filter((task) => task.runId === runId);
+  assertAcyclic(plannedTasks);
   const workspace = plannedTasks[0]?.workspace; if (!workspace) throw new Error("No scoped workspace");
+  for (const task of plannedTasks.filter((item) => item.status === "running")) await store.updateTask(task.id, { status: "pending", error: "Recovered after an interrupted scheduler process." });
   let baseline = current.execution?.initialWorkspaceFiles ? new Map(Object.entries(current.execution.initialWorkspaceFiles)) : await snapshotWorkspace(workspace);
   if (!current.execution?.initialWorkspaceFiles) { current = await store.updateRun(runId, { execution: { provider: provider.constructor.name === "MockAgentProvider" ? "mock" : provider.constructor.name === "CodexSdkProvider" ? "codex-sdk" : "codex-cli", initialWorkspaceHash: workspaceStateHash(baseline), initialWorkspaceFiles: Object.fromEntries(baseline), costSource: "tool-call proxy until provider billing is available" } }); }
   if (current.status === "planned") { assertTransition(current.status, "validated"); current = await store.updateRun(runId, { status: "validated" }); await store.addEvent({ runId, type: "workflow.validated", payload: { strategy: current.strategy }, dedupeKey: "workflow.validated" }); }
@@ -38,6 +56,13 @@ export async function executeRun(store: FileStore, runId: string, provider: Agen
   }
   const finalTasks = store.snapshot().tasks.filter((task) => task.runId === runId);
   if (finalTasks.some((task) => task.status === "failed")) { await store.updateRun(runId, { status: "failed", error: "One or more tasks failed", completedAt: new Date().toISOString() }); return; }
+  if (finalTasks.some((task) => task.status !== "completed")) {
+    current = store.snapshot().runs.find((item) => item.id === runId)!;
+    if (current.status === "queued") { assertTransition(current.status, "running"); await store.updateRun(runId, { status: "running" }); }
+    const active = store.snapshot().runs.find((item) => item.id === runId)!;
+    if (["running", "verifying"].includes(active.status)) await store.updateRun(runId, { status: "failed", error: "Scheduler stopped before every planned task completed", completedAt: new Date().toISOString() });
+    return;
+  }
   current = store.snapshot().runs.find((item) => item.id === runId)!; if (current.status === "cancelled") return;
   if (current.status === "running" || current.status === "queued") { assertTransition(current.status, "verifying"); await store.updateRun(runId, { status: "verifying" }); }
   const verifier = await verifyOrderService(workspace, baseline);

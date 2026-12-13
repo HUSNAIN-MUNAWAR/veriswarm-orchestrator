@@ -18,10 +18,11 @@ export class CodexSdkProvider implements AgentProvider {
   constructor(private readonly options: { model?: string; timeoutMs?: number } = {}) {}
   async run(context: AgentExecutionContext): Promise<AgentExecutionResult> {
     const started = Date.now();
+    const timeoutMs = this.options.timeoutMs ?? context.timeoutMs;
     const codexPath = process.env.CODEX_PATH ?? await discoverCodexPath();
     const codex = new Codex(codexPath ? { codexPathOverride: codexPath } : undefined);
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), context.timeoutMs);
+    const timeout = setTimeout(() => controller.abort(), timeoutMs);
     const thread = codex.startThread({
       model: this.options.model || process.env.CODEX_MODEL || undefined,
       sandboxMode: "workspace-write",
@@ -33,14 +34,18 @@ export class CodexSdkProvider implements AgentProvider {
     });
     const events: Array<{ type: string; payload: Record<string, unknown> }> = [];
     try {
-      const streamed = await withTimeout(thread.runStreamed(context.prompt, { signal: controller.signal }), context.timeoutMs, "Codex thread start timed out");
-      const items: Array<Record<string, unknown>> = [];
-      let usage = 0;
-      for await (const event of streamed.events) {
-        events.push({ type: event.type, payload: eventPayload(event) });
-        if (event.type === "item.completed") items.push(event.item as unknown as Record<string, unknown>);
-        if (event.type === "turn.completed") usage = event.usage.input_tokens + event.usage.output_tokens + event.usage.reasoning_output_tokens;
-      }
+      const streamed = await withTimeout(thread.runStreamed(context.prompt, { signal: controller.signal }), timeoutMs, "Codex thread start timed out");
+      const collected = await withTimeout((async () => {
+        const items: Array<Record<string, unknown>> = [];
+        let usage = 0;
+        for await (const event of streamed.events) {
+          events.push({ type: event.type, payload: eventPayload(event) });
+          if (event.type === "item.completed") items.push(event.item as unknown as Record<string, unknown>);
+          if (event.type === "turn.completed") usage = event.usage.input_tokens + event.usage.output_tokens + event.usage.reasoning_output_tokens;
+        }
+        return { items, usage };
+      })(), timeoutMs, "Codex event stream timed out");
+      const { items, usage } = collected;
       const finalResponse = items.filter((item) => item.type === "agent_message").map((item) => String(item.text ?? "")).join("\n");
       const toolCalls = items.filter((item) => item.type === "command_execution" || item.type === "mcp_tool_call").length;
       const changedFiles = items.flatMap((item) => item.type === "file_change" ? ((item.changes as Array<{ path: string }> | undefined) ?? []).map((change) => change.path) : []);
@@ -75,9 +80,16 @@ export class MockAgentProvider implements AgentProvider {
 }
 
 export function providerFromEnvironment(): AgentProvider {
-  if (process.env.VERISWARM_PROVIDER === "codex") return new CodexSdkProvider({ model: process.env.CODEX_MODEL });
-  if (process.env.VERISWARM_PROVIDER === "cli") return new CodexCliProvider();
-  return new MockAgentProvider();
+  const configured = process.env.VERISWARM_PROVIDER?.trim().toLowerCase();
+  const production = process.env.NODE_ENV === "production" || process.env.VERISWARM_ENV === "production";
+  if (!configured) {
+    if (production) throw new Error("VERISWARM_PROVIDER must be explicitly set in production");
+    return new MockAgentProvider();
+  }
+  if (configured === "codex") return new CodexSdkProvider({ model: process.env.CODEX_MODEL });
+  if (configured === "cli") return new CodexCliProvider();
+  if (configured === "mock" && !production) return new MockAgentProvider();
+  throw new Error(`Unsupported VERISWARM_PROVIDER: ${configured}`);
 }
 
 async function withTimeout<T>(promise: Promise<T>, timeoutMs: number, message: string): Promise<T> {

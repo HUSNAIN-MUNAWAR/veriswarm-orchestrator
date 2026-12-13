@@ -20,9 +20,9 @@ export function assertTransition(from: RunStatus, to: RunStatus): void {
   if (!canTransition(from, to)) throw new Error(`Invalid run transition: ${from} -> ${to}`);
 }
 
-export function readyTasks(tasks: Array<{ status: TaskStatus; dependsOn: string[] }>): number[] {
-  const completed = new Set(tasks.filter((t) => t.status === "completed").map((_, i) => i));
-  return tasks.map((task, i) => task.status === "pending" && task.dependsOn.every((dependency) => completed.has(Number(dependency)) || dependency === "completed") ? i : -1).filter((i) => i >= 0);
+export function readyTasks(tasks: Array<{ id?: string; status: TaskStatus; dependsOn: string[] }>): number[] {
+  const completed = new Set(tasks.flatMap((task, index) => task.status === "completed" ? [String(index), task.id].filter((value): value is string => Boolean(value)) : []));
+  return tasks.map((task, i) => task.status === "pending" && task.dependsOn.every((dependency) => completed.has(dependency) || dependency === "completed") ? i : -1).filter((i) => i >= 0);
 }
 
 export function taskDependenciesSatisfied(task: { dependsOn: string[] }, byId: Map<string, { status: TaskStatus }>): boolean {

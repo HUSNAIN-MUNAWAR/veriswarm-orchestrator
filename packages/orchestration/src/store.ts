@@ -2,7 +2,7 @@ import { createHash, randomUUID } from "node:crypto";
 import { mkdir, open, readFile, rename, unlink } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import type { AgentEvent, Artifact, ApprovalRequest, EvaluationRecord, PromptVersion, Run, StoreData, Task } from "../../contracts/src/index.ts";
-import { EventSchema, RunSchema, TaskSchema } from "../../contracts/src/index.ts";
+import { AgentRoleValues, EventSchema, RunSchema, RunStatusValues, StrategyValues, TaskSchema, TaskStatusValues } from "../../contracts/src/index.ts";
 
 const empty: StoreData = { runs: [], tasks: [], events: [], artifacts: [], approvals: [], promptVersions: [], evaluations: [] };
 
@@ -80,5 +80,43 @@ function isFileNotFound(error: unknown): boolean {
 function isStoreData(value: unknown): value is StoreData {
   if (!value || typeof value !== "object") return false;
   const candidate = value as Record<string, unknown>;
-  return ["runs", "tasks", "events", "artifacts", "approvals", "promptVersions", "evaluations"].every((key) => Array.isArray(candidate[key]));
+  if (!["runs", "tasks", "events", "artifacts", "approvals", "promptVersions", "evaluations"].every((key) => Array.isArray(candidate[key]))) return false;
+  const runs = candidate.runs as unknown[];
+  const runIds = new Set(runs.filter(isRecord).map((run) => run.id).filter((id): id is string => typeof id === "string"));
+  const tasks = candidate.tasks as unknown[];
+  const taskIds = new Set(tasks.filter(isRecord).map((task) => task.id).filter((id): id is string => typeof id === "string"));
+  return runIds.size === runs.length && taskIds.size === tasks.length && runs.every(isRunRecord)
+    && tasks.every((task) => isTaskRecord(task, runIds, taskIds))
+    && (candidate.events as unknown[]).every((event) => isEventRecord(event, runIds, taskIds))
+    && (candidate.artifacts as unknown[]).every((artifact) => isArtifactRecord(artifact, runIds, taskIds))
+    && (candidate.approvals as unknown[]).every((approval) => isApprovalRecord(approval, runIds, taskIds))
+    && (candidate.promptVersions as unknown[]).every(isPromptVersionRecord)
+    && (candidate.evaluations as unknown[]).every(isEvaluationRecord);
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> { return typeof value === "object" && value !== null && !Array.isArray(value); }
+function isString(value: unknown): value is string { return typeof value === "string"; }
+function isStringArray(value: unknown): value is string[] { return Array.isArray(value) && value.every(isString); }
+function isNonNegativeInteger(value: unknown): value is number { return typeof value === "number" && Number.isInteger(value) && value >= 0; }
+function isPositiveInteger(value: unknown): value is number { return typeof value === "number" && Number.isInteger(value) && value > 0; }
+function isRunRecord(value: unknown): boolean {
+  return isRecord(value) && isString(value.id) && isString(value.projectId) && isString(value.goal) && isString(value.workspace) && RunStatusValues.includes(value.status as Run["status"]) && StrategyValues.includes(value.strategy as Run["strategy"]) && typeof value.riskScore === "number" && Number.isFinite(value.riskScore) && value.riskScore >= 0 && value.riskScore <= 1 && typeof value.requiresApproval === "boolean" && isNonNegativeInteger(value.version) && isString(value.createdAt) && isString(value.updatedAt);
+}
+function isTaskRecord(value: unknown, runIds: Set<string>, taskIds: Set<string>): boolean {
+  return isRecord(value) && isString(value.id) && isString(value.runId) && runIds.has(value.runId) && isString(value.title) && isString(value.description) && AgentRoleValues.includes(value.role as Task["role"]) && TaskStatusValues.includes(value.status as Task["status"]) && isStringArray(value.dependsOn) && value.dependsOn.every((dependency) => taskIds.has(dependency)) && isNonNegativeInteger(value.attempts) && isPositiveInteger(value.maxAttempts) && isString(value.workspace) && typeof value.requiresApproval === "boolean" && isString(value.createdAt) && isString(value.updatedAt);
+}
+function isEventRecord(value: unknown, runIds: Set<string>, taskIds: Set<string>): boolean {
+  return isRecord(value) && isString(value.id) && isString(value.runId) && runIds.has(value.runId) && (value.taskId === undefined || (isString(value.taskId) && taskIds.has(value.taskId))) && isString(value.type) && isString(value.timestamp) && isRecord(value.payload) && isString(value.hash) && (value.dedupeKey === undefined || isString(value.dedupeKey));
+}
+function isArtifactRecord(value: unknown, runIds: Set<string>, taskIds: Set<string>): boolean {
+  return isRecord(value) && isString(value.id) && isString(value.runId) && runIds.has(value.runId) && (value.taskId === undefined || (isString(value.taskId) && taskIds.has(value.taskId))) && isString(value.kind) && isString(value.path) && isString(value.sha256) && isNonNegativeInteger(value.bytes) && isString(value.createdAt);
+}
+function isApprovalRecord(value: unknown, runIds: Set<string>, taskIds: Set<string>): boolean {
+  return isRecord(value) && isString(value.id) && isString(value.runId) && runIds.has(value.runId) && isString(value.taskId) && taskIds.has(value.taskId) && (value.status === "pending" || value.status === "approved" || value.status === "rejected") && isString(value.reason) && (value.decidedBy === undefined || isString(value.decidedBy)) && (value.decidedAt === undefined || isString(value.decidedAt));
+}
+function isPromptVersionRecord(value: unknown): boolean {
+  return isRecord(value) && isString(value.id) && AgentRoleValues.includes(value.role as PromptVersion["role"]) && isPositiveInteger(value.version) && isString(value.content) && (value.parentId === undefined || isString(value.parentId)) && (value.status === "draft" || value.status === "candidate" || value.status === "frozen" || value.status === "rejected") && isStringArray(value.evidence) && isString(value.createdAt);
+}
+function isEvaluationRecord(value: unknown): boolean {
+  return isRecord(value) && isString(value.id) && StrategyValues.includes(value.strategy as EvaluationRecord["strategy"]) && (value.split === "development" || value.split === "held-out") && Array.isArray(value.outcomes) && value.outcomes.every((outcome) => isRecord(outcome) && isString(outcome.caseId) && typeof outcome.success === "boolean" && typeof outcome.reviewed === "boolean" && typeof outcome.costUsd === "number" && Number.isFinite(outcome.costUsd) && typeof outcome.toolCalls === "number" && Number.isFinite(outcome.toolCalls) && typeof outcome.recovered === "boolean") && isString(value.createdAt);
 }
